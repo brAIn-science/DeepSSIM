@@ -22,7 +22,7 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--augment',            action='store_true', help='Enable data augmentation during feature extraction.')
     parser.add_argument('--use_gpu',            action='store_true', help='Enable GPU acceleration for model inference.')
-    parser.add_argument('--metric_name',        type=str, required=True, choices=['dar', 'ums_sscd', 'deepssim'])
+    parser.add_argument('--metric_name',        type=str, required=True, choices=['semdedup', 'ums_sscd', 'dar', 'deepssim'])
     parser.add_argument('--model_path',         type=str, required=True, help='Path to the pre-trained model weights.')
     parser.add_argument('--dataset_images_dir', type=str, required=True, help='Directory containing the dataset images.')
     parser.add_argument('--embeddings_dir',     type=str, required=True, help='Output directory to save the extracted embeddings.')

@@ -16,7 +16,7 @@ from src.factories.registry import MetricFactoryRegistry
 if __name__ == '__main__':
 
     parser = argparse.ArgumentParser()
-    parser.add_argument('--metric_name',        type=str, required=True, choices=['dar', 'ums_sscd', 'ums_l2', 'deepssim'])
+    parser.add_argument('--metric_name',        type=str, required=True, choices=['semdedup', 'ums_sscd', 'ums_l2', 'dar', 'deepssim'])
     parser.add_argument('--matrix_path',        type=str, required=True, help='Path to the precomputed score matrix file.')
     parser.add_argument('--real_indices_path',  type=str, required=True, help='Path to the real image index metadata file.')
     parser.add_argument('--synth_indices_path', type=str, required=True, help='Path to the synthetic image index metadata file.')
